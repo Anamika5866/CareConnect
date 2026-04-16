@@ -1,0 +1,15 @@
+# dependencies
+node_modules/
+
+# env files
+.env
+
+# logs
+*.log
+
+# builds
+dist/
+build/
+
+# editor
+.vscode/
